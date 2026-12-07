@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DocumentRules documentId="NAV_J44" xmlns="https://soap.api.nav.gov.hu/definitions/model/2.0/documentRules/1.1.0" version="1.15.0">
+    <Form formId="NAV_J44">
+        <Elem name="Field_0A0001F007A" type="FIELD">
+            <Rules>
+                <Rule ruleId="100006">
+                    <Xpath>let $nodes := //Block_120001,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F007A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F007A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F007A/text())))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F007A')} else  for $i in (1 to count($nodes))  return if (not( (boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F007A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F007A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F007A/text()))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120002/Field_0A0001F007A) then fn:path($nodes[$i]/FieldGroup_120002/Field_0A0001F007A) else concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F007A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'ERROR', 'ruleId':'100006', 'errorCode':'m001', 'fieldId':'Field_0A0001F007A', 'message':'A mező kötelezően kitöltendő! (Hibakód=m001)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001F006A" type="FIELD">
+            <Rules>
+                <Rule ruleId="100004">
+                    <Xpath>let $nodes := //Block_120001,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F006A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F006A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F006A/text())))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F006A')} else  for $i in (1 to count($nodes))  return if (not( (boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F006A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F006A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F006A/text()))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120002/Field_0A0001F006A) then fn:path($nodes[$i]/FieldGroup_120002/Field_0A0001F006A) else concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F006A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'ERROR', 'ruleId':'100004', 'errorCode':'m001', 'fieldId':'Field_0A0001F006A', 'message':'A mező kötelezően kitöltendő! (Hibakód=m001)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001G007A" type="FIELD">
+            <Rules>
+                <Rule ruleId="24">
+                    <Xpath>let $nodes := //Block_120010,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if(( (not((boolean(xs:boolean(//Block_120010/FieldGroup_120003/Field_0A0001G006A/text()))))) or (boolean((if(empty(//Block_120010/FieldGroup_120003/Field_0A0001G007A/text()) or string(//Block_120010/FieldGroup_120003/Field_0A0001G007A/text()) = '') then '' else //Block_120010/FieldGroup_120003/Field_0A0001G007A/text()))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G007A')} else  for $i in (1 to count($nodes))  return if (not( ( (not((boolean(xs:boolean(//Block_120010/FieldGroup_120003/Field_0A0001G006A/text()))))) or (boolean((if(empty(//Block_120010/FieldGroup_120003/Field_0A0001G007A/text()) or string(//Block_120010/FieldGroup_120003/Field_0A0001G007A/text()) = '') then '' else //Block_120010/FieldGroup_120003/Field_0A0001G007A/text())))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120003/Field_0A0001G007A) then fn:path($nodes[$i]/FieldGroup_120003/Field_0A0001G007A) else concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G007A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'CRITICAL', 'ruleId':'24', 'errorCode':'M008', 'fieldId':'Field_0A0001G007A', 'message':'[Kérelem, kifogás típusa/Kérelem, kifogás típusa] Hiánypótlás jelölésekor a hivatkozott ügyszám megadása kötelező!  (Hibakód=M008)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>CRITICAL</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001G001A" type="FIELD">
+            <Rules>
+                <Rule ruleId="100007">
+                    <Xpath>let $nodes := //Block_120010,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if((boolean((if(empty(//Block_120010/FieldGroup_120003/Field_0A0001G001A/text()) or string(//Block_120010/FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else //Block_120010/FieldGroup_120003/Field_0A0001G001A/text())))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G001A')} else  for $i in (1 to count($nodes))  return if (not( (boolean((if(empty(//Block_120010/FieldGroup_120003/Field_0A0001G001A/text()) or string(//Block_120010/FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else //Block_120010/FieldGroup_120003/Field_0A0001G001A/text()))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120003/Field_0A0001G001A) then fn:path($nodes[$i]/FieldGroup_120003/Field_0A0001G001A) else concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G001A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'ERROR', 'ruleId':'100007', 'errorCode':'m001', 'fieldId':'Field_0A0001G001A', 'message':'A mező kötelezően kitöltendő! (Hibakód=m001)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001F001A" type="FIELD">
+            <Rules>
+                <Rule ruleId="4">
+                    <Xpath>let $nodes := //Block_120001,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if(( (not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F001A/text()))))) or ( (let $adoszam5 := replace(string((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F001A/text())), '-', '') return (if(empty($adoszam5) or $adoszam5 = '') then true() else boolean($adoszam5[matches(substring($adoszam5, 1, 8), '^[0-9]{8}$')][(10 - ((sum(for $k5 in 1 to 7 return number(substring(string(.), $k5, 1)) * (9, 7, 3, 1, 9, 7, 3)[$k5]) mod 10))) mod 10 = number(substring(string(.), 8, 1))]) and string-length($adoszam5) = 11 and substring($adoszam5, 1,1) != ('0', '8') and substring($adoszam5, 9,1) = ('1', '2', '3', '4', '9') and ((number(substring($adoszam5, 10,2)) &gt; 1 and number(substring($adoszam5, 10,2)) &lt; 45 and number(substring($adoszam5, 10,2)) != 21) or number(substring($adoszam5, 10,2)) = 51)))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F001A')} else  for $i in (1 to count($nodes))  return if (not( ( (not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F001A/text()))))) or ( (let $adoszam5 := replace(string((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F001A/text())), '-', '') return (if(empty($adoszam5) or $adoszam5 = '') then true() else boolean($adoszam5[matches(substring($adoszam5, 1, 8), '^[0-9]{8}$')][(10 - ((sum(for $k5 in 1 to 7 return number(substring(string(.), $k5, 1)) * (9, 7, 3, 1, 9, 7, 3)[$k5]) mod 10))) mod 10 = number(substring(string(.), 8, 1))]) and string-length($adoszam5) = 11 and substring($adoszam5, 1,1) != ('0', '8') and substring($adoszam5, 9,1) = ('1', '2', '3', '4', '9') and ((number(substring($adoszam5, 10,2)) &gt; 1 and number(substring($adoszam5, 10,2)) &lt; 45 and number(substring($adoszam5, 10,2)) != 21) or number(substring($adoszam5, 10,2)) = 51))))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120002/Field_0A0001F001A) then fn:path($nodes[$i]/FieldGroup_120002/Field_0A0001F001A) else concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F001A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'CRITICAL', 'ruleId':'4', 'errorCode':'M003', 'fieldId':'Field_0A0001F001A', 'message':'[Azonosító adatok/Azonosító adatok] Az adószám CDV hibás!  (Hibakód=M003)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>CRITICAL</Severity>
+                </Rule>
+                <Rule ruleId="5">
+                    <Xpath>let $nodes := //Block_120001,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if(( (not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F001A/text()))))) or ( not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text()))))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F001A')} else  for $i in (1 to count($nodes))  return if (not( ( (not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F001A/text()))))) or ( not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text())))))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120002/Field_0A0001F001A) then fn:path($nodes[$i]/FieldGroup_120002/Field_0A0001F001A) else concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F001A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'CRITICAL', 'ruleId':'5', 'errorCode':'M004', 'fieldId':'Field_0A0001F001A', 'message':'[Azonosító adatok/Azonosító adatok] Az adózó adószáma és az adózó adóazonosító jele egyszerre nem lehet kitöltve!  (Hibakód=M004)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>CRITICAL</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001G006A" type="FIELD">
+            <Rules>
+                <Rule ruleId="23">
+                    <Xpath>let $nodes := //Block_120010,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if(( (not((boolean((if(empty(//Block_120010/FieldGroup_120003/Field_0A0001G007A/text()) or string(//Block_120010/FieldGroup_120003/Field_0A0001G007A/text()) = '') then '' else //Block_120010/FieldGroup_120003/Field_0A0001G007A/text()))))) or (boolean(xs:boolean(//Block_120010/FieldGroup_120003/Field_0A0001G006A/text()))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G006A')} else  for $i in (1 to count($nodes))  return if (not( ( (not((boolean((if(empty(//Block_120010/FieldGroup_120003/Field_0A0001G007A/text()) or string(//Block_120010/FieldGroup_120003/Field_0A0001G007A/text()) = '') then '' else //Block_120010/FieldGroup_120003/Field_0A0001G007A/text()))))) or (boolean(xs:boolean(//Block_120010/FieldGroup_120003/Field_0A0001G006A/text())))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120003/Field_0A0001G006A) then fn:path($nodes[$i]/FieldGroup_120003/Field_0A0001G006A) else concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G006A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'CRITICAL', 'ruleId':'23', 'errorCode':'M007', 'fieldId':'Field_0A0001G006A', 'message':'[Kérelem, kifogás típusa/Kérelem, kifogás típusa] Hivatkozott ügyszám megadásakor a hiánypótlás jelölése kötelező!  (Hibakód=M007)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>CRITICAL</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001F002A" type="FIELD">
+            <Rules>
+                <Rule ruleId="2">
+                    <Xpath>let $nodes := //Block_120001,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if(( (not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text()))))) or ( (if(empty((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text())) or string((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text())) = '') then true() else (if(boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text()))) then (boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text())[matches(string(.), '^[0-9]{10}$')][(number(substring(string(.), 1, 1)) = 8 and ((sum(for $k5 in 1 to 9 return number(substring(string(.), $k5, 1)) * $k5) mod 11)) = number(substring(string(.), 10, 1)))])) else true()))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F002A')} else  for $i in (1 to count($nodes))  return if (not( ( (not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text()))))) or ( (if(empty((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text())) or string((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text())) = '') then true() else (if(boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text()))) then (boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text())[matches(string(.), '^[0-9]{10}$')][(number(substring(string(.), 1, 1)) = 8 and ((sum(for $k5 in 1 to 9 return number(substring(string(.), $k5, 1)) * $k5) mod 11)) = number(substring(string(.), 10, 1)))])) else true())))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120002/Field_0A0001F002A) then fn:path($nodes[$i]/FieldGroup_120002/Field_0A0001F002A) else concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F002A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'CRITICAL', 'ruleId':'2', 'errorCode':'M001', 'fieldId':'Field_0A0001F002A', 'message':'[Azonosító adatok/Azonosító adatok] Az adóazonosító jel CDV hibás!  (Hibakód=M001)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>CRITICAL</Severity>
+                </Rule>
+                <Rule ruleId="3">
+                    <Xpath>let $nodes := //Block_120001,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if(( (not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text()))))) or ( not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F001A/text()))))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F002A')} else  for $i in (1 to count($nodes))  return if (not( ( (not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text()))))) or ( not((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F001A/text())))))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120002/Field_0A0001F002A) then fn:path($nodes[$i]/FieldGroup_120002/Field_0A0001F002A) else concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F002A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'CRITICAL', 'ruleId':'3', 'errorCode':'M002', 'fieldId':'Field_0A0001F002A', 'message':'[Azonosító adatok/Azonosító adatok] Az adózó adószáma és az adózó adóazonosító jele egyszerre nem lehet kitöltve!  (Hibakód=M002)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>CRITICAL</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001G005A" type="FIELD">
+            <Rules>
+                <Rule ruleId="27">
+                    <Xpath>let $nodes := //Block_120010,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if((boolean((if(empty(//Block_120010/FieldGroup_120003/Field_0A0001G005A/text()) or string(//Block_120010/FieldGroup_120003/Field_0A0001G005A/text()) = '') then '' else //Block_120010/FieldGroup_120003/Field_0A0001G005A/text())))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G005A')} else  for $i in (1 to count($nodes))  return if (not( (boolean((if(empty(//Block_120010/FieldGroup_120003/Field_0A0001G005A/text()) or string(//Block_120010/FieldGroup_120003/Field_0A0001G005A/text()) = '') then '' else //Block_120010/FieldGroup_120003/Field_0A0001G005A/text()))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120003/Field_0A0001G005A) then fn:path($nodes[$i]/FieldGroup_120003/Field_0A0001G005A) else concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G005A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'CRITICAL', 'ruleId':'27', 'errorCode':'M009', 'fieldId':'Field_0A0001G005A', 'message':'[Kérelem, kifogás típusa/Kérelem, kifogás típusa] Kötelező kitölteni a jogorvoslattal, kifogással érintett döntés iktatószámát!  (Hibakód=M009)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>CRITICAL</Severity>
+                </Rule>
+                <Rule ruleId="28">
+                    <Xpath>let $nodes := //Block_120010,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if(( (not((boolean((if(empty(//Block_120010/FieldGroup_120003/Field_0A0001G005A/text()) or string(//Block_120010/FieldGroup_120003/Field_0A0001G005A/text()) = '') then '' else //Block_120010/FieldGroup_120003/Field_0A0001G005A/text()))))) or ( (let $barkod5 := replace(string((if(empty(//Block_120010/FieldGroup_120003/Field_0A0001G005A/text()) or string(//Block_120010/FieldGroup_120003/Field_0A0001G005A/text()) = '') then '' else //Block_120010/FieldGroup_120003/Field_0A0001G005A/text())), '-', ''), $cdvValue5 := number(substring($barkod5, 10, 1)), $cdv5 := ((10 - ((sum(for $k5 in 1 to 10 return number(substring($barkod5, $k5, 1)) * (9, 7, 3, 1, 9, 7, 3, 1, 9)[$k5]) mod 10))) mod 10) return ($barkod5 = '0' or $barkod5 = '') or ((matches(substring($barkod5, 1, 10), '^[0-9]{10}$')) and ($cdvValue5 = $cdv5 or $cdvValue5 = ($cdv5 + 1) or $cdvValue5 = ($cdv5 + 2))))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G005A')} else  for $i in (1 to count($nodes))  return if (not( ( (not((boolean((if(empty(//Block_120010/FieldGroup_120003/Field_0A0001G005A/text()) or string(//Block_120010/FieldGroup_120003/Field_0A0001G005A/text()) = '') then '' else //Block_120010/FieldGroup_120003/Field_0A0001G005A/text()))))) or ( (let $barkod5 := replace(string((if(empty(//Block_120010/FieldGroup_120003/Field_0A0001G005A/text()) or string(//Block_120010/FieldGroup_120003/Field_0A0001G005A/text()) = '') then '' else //Block_120010/FieldGroup_120003/Field_0A0001G005A/text())), '-', ''), $cdvValue5 := number(substring($barkod5, 10, 1)), $cdv5 := ((10 - ((sum(for $k5 in 1 to 10 return number(substring($barkod5, $k5, 1)) * (9, 7, 3, 1, 9, 7, 3, 1, 9)[$k5]) mod 10))) mod 10) return ($barkod5 = '0' or $barkod5 = '') or ((matches(substring($barkod5, 1, 10), '^[0-9]{10}$')) and ($cdvValue5 = $cdv5 or $cdvValue5 = ($cdv5 + 1) or $cdvValue5 = ($cdv5 + 2)))))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120003/Field_0A0001G005A) then fn:path($nodes[$i]/FieldGroup_120003/Field_0A0001G005A) else concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G005A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'CRITICAL', 'ruleId':'28', 'errorCode':'M010', 'fieldId':'Field_0A0001G005A', 'message':'[Kérelem, kifogás típusa/Kérelem, kifogás típusa] Hibás a jogorvoslattal/kifogással érintett döntés iktatószáma!  (Hibakód=M010)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>CRITICAL</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001H003A" type="FIELD">
+            <Rules>
+                <Rule ruleId="14">
+                    <Xpath>let $nodes := //Block_120008,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if(( (not(( (( (( (( 'N') = 'I')) or ( (( 'N') = nil)))) and (boolean((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) = '') then '' else //Block_120008/FieldGroup_120009/Field_0A0001H003A/text()))))))) or ( (if(empty((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) = '') then '' else //Block_120008/FieldGroup_120009/Field_0A0001H003A/text())) or string((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) = '') then '' else //Block_120008/FieldGroup_120009/Field_0A0001H003A/text())) = '') then true() else (if(boolean((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) = '') then '' else //Block_120008/FieldGroup_120009/Field_0A0001H003A/text()))) then (boolean((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) = '') then '' else //Block_120008/FieldGroup_120009/Field_0A0001H003A/text())[matches(string(.), '^[0-9]{10}$')][(number(substring(string(.), 1, 1)) = 8 and ((sum(for $k15 in 1 to 9 return number(substring(string(.), $k15, 1)) * $k15) mod 11)) = number(substring(string(.), 10, 1)))])) else true()))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H003A')} else  for $i in (1 to count($nodes))  return if (not( ( (not(( (( (( (( 'N') = 'I')) or ( (( 'N') = nil)))) and (boolean((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) = '') then '' else //Block_120008/FieldGroup_120009/Field_0A0001H003A/text()))))))) or ( (if(empty((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) = '') then '' else //Block_120008/FieldGroup_120009/Field_0A0001H003A/text())) or string((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) = '') then '' else //Block_120008/FieldGroup_120009/Field_0A0001H003A/text())) = '') then true() else (if(boolean((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) = '') then '' else //Block_120008/FieldGroup_120009/Field_0A0001H003A/text()))) then (boolean((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) = '') then '' else //Block_120008/FieldGroup_120009/Field_0A0001H003A/text())[matches(string(.), '^[0-9]{10}$')][(number(substring(string(.), 1, 1)) = 8 and ((sum(for $k15 in 1 to 9 return number(substring(string(.), $k15, 1)) * $k15) mod 11)) = number(substring(string(.), 10, 1)))])) else true())))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120009/Field_0A0001H003A) then fn:path($nodes[$i]/FieldGroup_120009/Field_0A0001H003A) else concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H003A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'CRITICAL', 'ruleId':'14', 'errorCode':'14', 'fieldId':'Field_0A0001H003A', 'message':'[Főlap] CDV hibás adóazonosító jel! (Hibakód=14)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>CRITICAL</Severity>
+                </Rule>
+                <Rule parentElemName="120008" ruleId="30">
+                    <Xpath>let $nodes := //Block_120008,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if((not((boolean(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()))) or ( (( (( 'N') = 'I')))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H003A')} else  for $i in (1 to count($nodes))  return if (not( (not((boolean(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()))) or ( (( (( 'N') = 'I'))))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120009/Field_0A0001H003A) then fn:path($nodes[$i]/FieldGroup_120009/Field_0A0001H003A) else concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H003A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'WARNING', 'ruleId':'30', 'errorCode':'30', 'fieldId':'Field_0A0001H003A', 'message':'Csak azonosítás nélküli belépéskor tölthető! (Hibakód=30)' }  )</Xpath>
+                    <RuleType>BLOCK_VISIBILITY_VALIDITY_RULE</RuleType>
+                    <Severity>WARNING</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001F005A" type="FIELD">
+            <Rules>
+                <Rule ruleId="100005">
+                    <Xpath>let $nodes := //Block_120001,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F005A/text())))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F005A')} else  for $i in (1 to count($nodes))  return if (not( (boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F005A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F005A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F005A/text()))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120002/Field_0A0001F005A) then fn:path($nodes[$i]/FieldGroup_120002/Field_0A0001F005A) else concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F005A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'ERROR', 'ruleId':'100005', 'errorCode':'m001', 'fieldId':'Field_0A0001F005A', 'message':'A mező kötelezően kitöltendő! (Hibakód=m001)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001H002A" type="FIELD">
+            <Rules>
+                <Rule ruleId="11">
+                    <Xpath>let $nodes := //Block_120008,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if(( (not(( (( (( (( 'N') = 'I')) or ( (( 'N') = nil)))) and (boolean((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) = '') then () else (replace(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text(), '-', ''))))))))) or ( (replace(concat(if((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) = '') then () else (replace(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text(), '-', ''))) castable as xs:decimal) then (format-number(xs:decimal((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) = '') then () else (replace(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text(), '-', '')))), '00000000')) else (if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) = '') then () else (replace(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text(), '-', ''))), ''), '(\d{4})(\d{2})(\d{2})', '$1-$2-$3') castable as xs:date)))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H002A')} else  for $i in (1 to count($nodes))  return if (not( ( (not(( (( (( (( 'N') = 'I')) or ( (( 'N') = nil)))) and (boolean((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) = '') then () else (replace(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text(), '-', ''))))))))) or ( (replace(concat(if((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) = '') then () else (replace(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text(), '-', ''))) castable as xs:decimal) then (format-number(xs:decimal((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) = '') then () else (replace(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text(), '-', '')))), '00000000')) else (if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()) = '') then () else (replace(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text(), '-', ''))), ''), '(\d{4})(\d{2})(\d{2})', '$1-$2-$3') castable as xs:date))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120009/Field_0A0001H002A) then fn:path($nodes[$i]/FieldGroup_120009/Field_0A0001H002A) else concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H002A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'CRITICAL', 'ruleId':'11', 'errorCode':'M005', 'fieldId':'Field_0A0001H002A', 'message':'[Azonosító adatok/Azonosító adatok] Hibás a dátum!  (Hibakód=M005)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>CRITICAL</Severity>
+                </Rule>
+                <Rule parentElemName="120008" ruleId="30">
+                    <Xpath>let $nodes := //Block_120008,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if((not((boolean(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()))) or ( (( (( 'N') = 'I')))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H002A')} else  for $i in (1 to count($nodes))  return if (not( (not((boolean(//Block_120008/FieldGroup_120009/Field_0A0001H002A/text()))) or ( (( (( 'N') = 'I'))))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120009/Field_0A0001H002A) then fn:path($nodes[$i]/FieldGroup_120009/Field_0A0001H002A) else concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H002A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'WARNING', 'ruleId':'30', 'errorCode':'30', 'fieldId':'Field_0A0001H002A', 'message':'Csak azonosítás nélküli belépéskor tölthető! (Hibakód=30)' }  )</Xpath>
+                    <RuleType>BLOCK_VISIBILITY_VALIDITY_RULE</RuleType>
+                    <Severity>WARNING</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001F004A" type="FIELD">
+            <Rules>
+                <Rule ruleId="100008">
+                    <Xpath>let $nodes := //Block_120001,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F004A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F004A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F004A/text())))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F004A')} else  for $i in (1 to count($nodes))  return if (not( (boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F004A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F004A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F004A/text()))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120002/Field_0A0001F004A) then fn:path($nodes[$i]/FieldGroup_120002/Field_0A0001F004A) else concat(fn:path(//Form_NAV_J44), '/Block_120001/FieldGroup_120002/Field_0A0001F004A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'ERROR', 'ruleId':'100008', 'errorCode':'m001', 'fieldId':'Field_0A0001F004A', 'message':'A mező kötelezően kitöltendő! (Hibakód=m001)' }  )</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_form" type="FORM">
+            <Rules>
+                <Rule ruleId="15">
+                    <Xpath>let $maxPageNum_Folap := xs:integer(ceiling(max((count(//Block_120001/FieldGroup_120002),count(//Block_120008/FieldGroup_120009),count(//Block_120010/FieldGroup_120003))))) return ( for $idx in 1 to 1 return (let $checkResult := ( ((boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F002A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F002A/text()))) or (boolean((if(empty(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) or string(//Block_120001/FieldGroup_120002/Field_0A0001F001A/text()) = '') then '' else //Block_120001/FieldGroup_120002/Field_0A0001F001A/text())))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'15','severity':'CRITICAL','errorCode':'M006','fieldId':'Field_form','message':'[Azonosító adatok/Azonosító adatok] Kötelező kitölteni az adózó adószámát vagy adóazonosító jelét!  (Hibakód=M006)'}))</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>CRITICAL</Severity>
+                </Rule>
+                <Rule ruleId="29">
+                    <Xpath>let $maxPageNum_01 := xs:integer(ceiling(max((count(//Block_120005/Chain_120015/Chain_header),count(//Block_120005/Chain_120015/Chain_elem))))) return ( for $idx in 1 to max((count(//Block_120005/Chain_120015/Chain_elem) - ((max(($maxPageNum_01, 1 )) - 1) * 1), 1)) return (let $checkResult := ( ((boolean((if(empty(//Block_120005/Chain_120015/Chain_elem[($maxPageNum_01 - 1) * 1 + $idx]/FieldGroup_120007/Field_0BXXXXC001A/text()) or string(//Block_120005/Chain_120015/Chain_elem[($maxPageNum_01 - 1) * 1 + $idx]/FieldGroup_120007/Field_0BXXXXC001A/text()) = '') then '' else //Block_120005/Chain_120015/Chain_elem[($maxPageNum_01 - 1) * 1 + $idx]/FieldGroup_120007/Field_0BXXXXC001A/text()))) or ( ((if(empty(( (count(/*:Doc_NAV_J44/Form_NAV_J44/*[starts-with(name(), 'Attachment_')]))))) then 0 else number(( (count(/*:Doc_NAV_J44/Form_NAV_J44/*[starts-with(name(), 'Attachment_')]))))) &gt; (if(empty(0)) then 0 else number(0))))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'29','severity':'CRITICAL','errorCode':'M011','fieldId':'Field_form','message':'[Beadvány szövege/Beadvány szövege] Kötelező a beadvány szövegének kitöltése vagy  melléklet csatolása!  (Hibakód=M011)'}))</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>CRITICAL</Severity>
+                </Rule>
+                <Rule ruleId="16">
+                    <Xpath>let $maxPageNum_Folap := xs:integer(ceiling(max((count(//Block_120001/FieldGroup_120002),count(//Block_120008/FieldGroup_120009),count(//Block_120010/FieldGroup_120003))))) return ( for $idx in 1 to 1 return (let $checkResult := ( (not(( (( (( 'N') = 'I')) or ( (( 'N') = nil)))))) or (boolean((if(empty(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) or string(//Block_120008/FieldGroup_120009/Field_0A0001H003A/text()) = '') then '' else //Block_120008/FieldGroup_120009/Field_0A0001H003A/text()))))return  if(empty($checkResult) or $checkResult) then nil else map{'path':'','ruleId':'16','severity':'ERROR','errorCode':'16','fieldId':'Field_form','message':'[Nyomtatvány] [Főlap] A bejelentő azonosítót elektronikus beküldés esetén kötelező tölteni. (Hibakód=16)'}))</Xpath>
+                    <RuleType>VALIDITY_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001H00500A" type="FIELD">
+            <Rules>
+                <Rule parentElemName="120008" ruleId="30">
+                    <Xpath>let $nodes := //Block_120008,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if((not((boolean(//Block_120008/FieldGroup_120009/Field_0A0001H00500A/text()))) or ( (( (( 'N') = 'I')))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H00500A')} else  for $i in (1 to count($nodes))  return if (not( (not((boolean(//Block_120008/FieldGroup_120009/Field_0A0001H00500A/text()))) or ( (( (( 'N') = 'I'))))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120009/Field_0A0001H00500A) then fn:path($nodes[$i]/FieldGroup_120009/Field_0A0001H00500A) else concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H00500A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'WARNING', 'ruleId':'30', 'errorCode':'30', 'fieldId':'Field_0A0001H00500A', 'message':'Csak azonosítás nélküli belépéskor tölthető! (Hibakód=30)' }  )</Xpath>
+                    <RuleType>BLOCK_VISIBILITY_VALIDITY_RULE</RuleType>
+                    <Severity>WARNING</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001H00501A" type="FIELD">
+            <Rules>
+                <Rule parentElemName="120008" ruleId="30">
+                    <Xpath>let $nodes := //Block_120008,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if((not((boolean(//Block_120008/FieldGroup_120009/Field_0A0001H00501A/text()))) or ( (( (( 'N') = 'I')))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H00501A')} else  for $i in (1 to count($nodes))  return if (not( (not((boolean(//Block_120008/FieldGroup_120009/Field_0A0001H00501A/text()))) or ( (( (( 'N') = 'I'))))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120009/Field_0A0001H00501A) then fn:path($nodes[$i]/FieldGroup_120009/Field_0A0001H00501A) else concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H00501A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'WARNING', 'ruleId':'30', 'errorCode':'30', 'fieldId':'Field_0A0001H00501A', 'message':'Csak azonosítás nélküli belépéskor tölthető! (Hibakód=30)' }  )</Xpath>
+                    <RuleType>BLOCK_VISIBILITY_VALIDITY_RULE</RuleType>
+                    <Severity>WARNING</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001H001A" type="FIELD">
+            <Rules>
+                <Rule parentElemName="120008" ruleId="30">
+                    <Xpath>let $nodes := //Block_120008,   $chainPos := position(), $invalidNodes :=  if (empty($nodes)) then  if((not((boolean(//Block_120008/FieldGroup_120009/Field_0A0001H001A/text()))) or ( (( (( 'N') = 'I')))))) then () else map{ 'path':concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H001A')} else  for $i in (1 to count($nodes))  return if (not( (not((boolean(//Block_120008/FieldGroup_120009/Field_0A0001H001A/text()))) or ( (( (( 'N') = 'I'))))))) then map{ 'path': (if($nodes[$i]/FieldGroup_120009/Field_0A0001H001A) then fn:path($nodes[$i]/FieldGroup_120009/Field_0A0001H001A) else concat(fn:path(//Form_NAV_J44), '/Block_120008/FieldGroup_120009/Field_0A0001H001A')) } else ()  return  (  for $n in $invalidNodes  return map{  'path': $n?path , 'severity':'WARNING', 'ruleId':'30', 'errorCode':'30', 'fieldId':'Field_0A0001H001A', 'message':'Csak azonosítás nélküli belépéskor tölthető! (Hibakód=30)' }  )</Xpath>
+                    <RuleType>BLOCK_VISIBILITY_VALIDITY_RULE</RuleType>
+                    <Severity>WARNING</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001G002A" type="FIELD">
+            <Rules>
+                <Rule ruleId="V1">
+                    <Xpath>let $maxTechPageNum := xs:integer(ceiling(max((count(//Block_120001/FieldGroup_120002),count(//Block_120008/FieldGroup_120009),count(//Block_120010/FieldGroup_120003))))), $iterator := if(exists(//Block_120010)) then //Block_120010 else (.) , $result := $iterator ! (let $doc := .,  $chainPos := count(preceding-sibling::Chain_elem) + 1, $chain := ., $value := let $raw := (if(( not((boolean((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text())))))) then (if(empty('')) then '' else '') else (),  if(( ((boolean((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()))) and ( ((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()) = '1'))))) then (if(empty('Fellebbezés (Air. 124. §)')) then '' else 'Fellebbezés (Air. 124. §)') else () , ( if(( ((boolean((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()))) and ( ((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()) = '2'))))) then (if(empty('Felügyeleti intézkedés iránti kérelem (Air. 128. §)')) then '' else 'Felügyeleti intézkedés iránti kérelem (Air. 128. §)') else () , ( if(( ((boolean((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()))) and ( ((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()) = '3'))))) then (if(empty('Kifogás lefoglalás elrendelése ellen (Jöt. 102. § (2) bekezdés)')) then '' else 'Kifogás lefoglalás elrendelése ellen (Jöt. 102. § (2) bekezdés)') else () , ( if(( ((boolean((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()))) and ( ((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()) = '4'))))) then (if(empty('Kifogás csomagküldemény visszatartása ellen (Jöt. 98. § (3) bekezdés)')) then '' else 'Kifogás csomagküldemény visszatartása ellen (Jöt. 98. § (3) bekezdés)') else () , ('')))))[1] return  ( if(count($raw) &gt; 1) then $raw else (if(string($raw) = '0' and not((some $x in (FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text() ) satisfies not(empty($x))))) then () else $raw))  , $compare := (if(empty(FieldGroup_120003/Field_0A0001G002A/text()) or string(FieldGroup_120003/Field_0A0001G002A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G002A/text()) return (let $check := $value return if(((empty($check) or string($check) = '') and not(empty($compare) or string($compare) = '')) or ((empty($compare) or string($compare) = '') and not(empty($check) or string($check) = '')) or ((not((empty($compare)  or string($compare) = '')) and not(empty($check) or string($check) = '')) and normalize-space( $check ) != normalize-space($compare))) then map {'path': if(FieldGroup_120003/Field_0A0001G002A) then fn:path(FieldGroup_120003/Field_0A0001G002A) else concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G002A'),'severity': 'ERROR','ruleId': '1','errorCode':'1','fieldId': 'Field_0A0001G002A','message': concat('A program szerint a helyes érték "', if((empty($check) or string($check) = '')) then '(Üres)' else (string($check)),'". A mezőben lévő érték "', if((empty($compare) or string($compare) = '')) then '(Üres)' else string($compare),'". Technikai hiba!')} else () )) return $result</Xpath>
+                    <RuleType>VALUECALC_VALIDITY_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+                <Rule ruleId="1">
+                    <Xpath>let $maxTechPageNum := xs:integer(ceiling(max((count(//Block_120001/FieldGroup_120002),count(//Block_120008/FieldGroup_120009),count(//Block_120010/FieldGroup_120003))))), $iterator := if(exists(//Block_120010)) then //Block_120010 else (.) , $result := $iterator ! (let $doc := .,  $chainPos := count(preceding-sibling::Chain_elem) + 1, $chain := ., $value := let $raw := (if(( not((boolean((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text())))))) then (if(empty('')) then '' else '') else (),  if(( ((boolean((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()))) and ( ((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()) = '1'))))) then (if(empty('Fellebbezés (Air. 124. §)')) then '' else 'Fellebbezés (Air. 124. §)') else () , ( if(( ((boolean((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()))) and ( ((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()) = '2'))))) then (if(empty('Felügyeleti intézkedés iránti kérelem (Air. 128. §)')) then '' else 'Felügyeleti intézkedés iránti kérelem (Air. 128. §)') else () , ( if(( ((boolean((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()))) and ( ((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()) = '3'))))) then (if(empty('Kifogás lefoglalás elrendelése ellen (Jöt. 102. § (2) bekezdés)')) then '' else 'Kifogás lefoglalás elrendelése ellen (Jöt. 102. § (2) bekezdés)') else () , ( if(( ((boolean((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()))) and ( ((if(empty(FieldGroup_120003/Field_0A0001G001A/text()) or string(FieldGroup_120003/Field_0A0001G001A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G001A/text()) = '4'))))) then (if(empty('Kifogás csomagküldemény visszatartása ellen (Jöt. 98. § (3) bekezdés)')) then '' else 'Kifogás csomagküldemény visszatartása ellen (Jöt. 98. § (3) bekezdés)') else () , ('')))))[1] return  ( if(count($raw) &gt; 1) then $raw else (if(string($raw) = '0' and not((some $x in (FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text(),FieldGroup_120003/Field_0A0001G001A/text() ) satisfies not(empty($x))))) then () else $raw))  return  map { 'path': if(FieldGroup_120003/Field_0A0001G002A) then fn:path(FieldGroup_120003/Field_0A0001G002A) else concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G002A'), 'pageIndex': 0, 'value': $value } ) return $result</Xpath>
+                    <RuleType>VALUECALC_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0BXXXXB004A" type="FIELD">
+            <Rules>
+                <Rule ruleId="V20">
+                    <Xpath>let $maxTechPageNum := xs:integer(ceiling(max((count(//Block_120005/Chain_120015/Chain_header),count(//Block_120005/Chain_120015/Chain_elem))))), $iterator := if(exists(//Block_120005/Chain_120015/Chain_header)) then //Block_120005/Chain_120015/Chain_header else (.) , $result := $iterator ! (let $doc := .,  $chainPos := count(preceding-sibling::Chain_elem) + 1, $chain := ., $value := let $raw := (let $round1 := string(( (if((boolean((if(empty(//Block_120005/Chain_120015/Chain_elem[$chainPos]/FieldGroup_120007/Field_0BXXXXC001A/text()) or string(//Block_120005/Chain_120015/Chain_elem[$chainPos]/FieldGroup_120007/Field_0BXXXXC001A/text()) = '') then '' else //Block_120005/Chain_120015/Chain_elem[$chainPos]/FieldGroup_120007/Field_0BXXXXC001A/text())))) then ( ($chainPos)) else nil))) return if ($round1 castable as xs:decimal) then round(xs:decimal($round1)) else $round1 ) return  ( if(count($raw) &gt; 1) then $raw else (if(string($raw) = '0' and not((some $x in (FieldGroup_120007/Field_0BXXXXC001A/text(), if((boolean((if(empty(//Block_120005/Chain_120015/Chain_elem[$chainPos]/FieldGroup_120007/Field_0BXXXXC001A/text()) or string(//Block_120005/Chain_120015/Chain_elem[$chainPos]/FieldGroup_120007/Field_0BXXXXC001A/text()) = '') then '' else //Block_120005/Chain_120015/Chain_elem[$chainPos]/FieldGroup_120007/Field_0BXXXXC001A/text())))) then (FieldGroup_120016/Field_0BXXXXB004A/text()) else (null) ) satisfies not(empty($x))))) then () else $raw))  , $compare := (if(empty(FieldGroup_120016/Field_0BXXXXB004A/text()) or string(FieldGroup_120016/Field_0BXXXXB004A/text()) = '') then '' else number(FieldGroup_120016/Field_0BXXXXB004A/text())) return (let $check := $value return if(((empty($check) or string($check) = '') and not(empty($compare) or string($compare) = '')) or ((empty($compare) or string($compare) = '') and not(empty($check) or string($check) = '')) or ((not((empty($compare)  or string($compare) = '')) and not(empty($check) or string($check) = '')) and number( $check ) != number($compare))) then map {'path': if(FieldGroup_120016/Field_0BXXXXB004A) then fn:path(FieldGroup_120016/Field_0BXXXXB004A) else concat(fn:path(//Form_NAV_J44), '/Block_120005/Chain_120015/Chain_header/FieldGroup_120016/Field_0BXXXXB004A'),'severity': 'ERROR','ruleId': '20','errorCode':'20','fieldId': 'Field_0BXXXXB004A','message': concat('A program szerint a helyes érték "', if((empty($check) or string($check) = '')) then '(Üres)' else (string($check)),'". A mezőben lévő érték "', if((empty($compare) or string($compare) = '')) then '(Üres)' else string($compare),'". Technikai hiba!')} else () )) return $result</Xpath>
+                    <RuleType>VALUECALC_VALIDITY_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+                <Rule ruleId="20">
+                    <Xpath>let $maxTechPageNum := xs:integer(ceiling(max((count(//Block_120005/Chain_120015/Chain_header),count(//Block_120005/Chain_120015/Chain_elem))))), $iterator := if(exists(//Block_120005/Chain_120015/Chain_header)) then //Block_120005/Chain_120015/Chain_header else (.) , $result := $iterator ! (let $doc := .,  $chainPos := count(preceding-sibling::Chain_elem) + 1, $chain := ., $value := let $raw := (let $round1 := string(( (if((boolean((if(empty(//Block_120005/Chain_120015/Chain_elem/FieldGroup_120007/Field_0BXXXXC001A/text()) or string(//Block_120005/Chain_120015/Chain_elem/FieldGroup_120007/Field_0BXXXXC001A/text()) = '') then '' else //Block_120005/Chain_120015/Chain_elem/FieldGroup_120007/Field_0BXXXXC001A/text())))) then ( ($chainPos)) else nil))) return if ($round1 castable as xs:decimal) then round(xs:decimal($round1)) else $round1 ) return  ( if(count($raw) &gt; 1) then $raw else (if(string($raw) = '0' and not((some $x in (FieldGroup_120007/Field_0BXXXXC001A/text(), if((boolean((if(empty(//Block_120005/Chain_120015/Chain_elem/FieldGroup_120007/Field_0BXXXXC001A/text()) or string(//Block_120005/Chain_120015/Chain_elem/FieldGroup_120007/Field_0BXXXXC001A/text()) = '') then '' else //Block_120005/Chain_120015/Chain_elem/FieldGroup_120007/Field_0BXXXXC001A/text())))) then (FieldGroup_120016/Field_0BXXXXB004A/text()) else (null) ) satisfies not(empty($x))))) then () else $raw))  return  map { 'path': if(FieldGroup_120016/Field_0BXXXXB004A) then fn:path(FieldGroup_120016/Field_0BXXXXB004A) else concat(fn:path(//Form_NAV_J44), '/Block_120005/Chain_120015/Chain_header/FieldGroup_120016/Field_0BXXXXB004A'), 'pageIndex': 0, 'value': $value } ) return $result</Xpath>
+                    <RuleType>VALUECALC_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Field_0A0001G004A" type="FIELD">
+            <Rules>
+                <Rule ruleId="V26">
+                    <Xpath>let $maxTechPageNum := xs:integer(ceiling(max((count(//Block_120001/FieldGroup_120002),count(//Block_120008/FieldGroup_120009),count(//Block_120010/FieldGroup_120003))))), $iterator := if(exists(//Block_120010)) then //Block_120010 else (.) , $result := $iterator ! (let $doc := .,  $chainPos := count(preceding-sibling::Chain_elem) + 1, $chain := ., $value := let $raw := (map:get($matrices, lower-case('NAV_J45_VHKOD'))//inl:Row[if(xs:boolean(false())) then (upper-case(inl:Col[1])=upper-case(($doc !((if(empty($chain/FieldGroup_120003/Field_0A0001G003A/text()) or string($chain/FieldGroup_120003/Field_0A0001G003A/text()) = '') then '' else $chain/FieldGroup_120003/Field_0A0001G003A/text())))) and upper-case(inl:Col[1])=upper-case(($doc !((if(empty($chain/FieldGroup_120003/Field_0A0001G003A/text()) or string($chain/FieldGroup_120003/Field_0A0001G003A/text()) = '') then '' else $chain/FieldGroup_120003/Field_0A0001G003A/text())))) ) else (inl:Col[1]=($doc !((if(empty($chain/FieldGroup_120003/Field_0A0001G003A/text()) or string($chain/FieldGroup_120003/Field_0A0001G003A/text()) = '') then '' else $chain/FieldGroup_120003/Field_0A0001G003A/text()))) and inl:Col[1]=($doc !((if(empty($chain/FieldGroup_120003/Field_0A0001G003A/text()) or string($chain/FieldGroup_120003/Field_0A0001G003A/text()) = '') then '' else $chain/FieldGroup_120003/Field_0A0001G003A/text()))) )]/inl:Col[2], '')[1] return  ( if(count($raw) &gt; 1) then $raw else (if(string($raw) = '0' and not((some $x in (FieldGroup_120003/Field_0A0001G003A/text() ) satisfies not(empty($x))))) then () else $raw))  , $compare := (if(empty(FieldGroup_120003/Field_0A0001G004A/text()) or string(FieldGroup_120003/Field_0A0001G004A/text()) = '') then '' else FieldGroup_120003/Field_0A0001G004A/text()) return (let $check := $value return if(((empty($check) or string($check) = '') and not(empty($compare) or string($compare) = '')) or ((empty($compare) or string($compare) = '') and not(empty($check) or string($check) = '')) or ((not((empty($compare)  or string($compare) = '')) and not(empty($check) or string($check) = '')) and normalize-space( $check ) != normalize-space($compare))) then map {'path': if(FieldGroup_120003/Field_0A0001G004A) then fn:path(FieldGroup_120003/Field_0A0001G004A) else concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G004A'),'severity': 'ERROR','ruleId': '26','errorCode':'26','fieldId': 'Field_0A0001G004A','message': concat('A program szerint a helyes érték "', if((empty($check) or string($check) = '')) then '(Üres)' else (string($check)),'". A mezőben lévő érték "', if((empty($compare) or string($compare) = '')) then '(Üres)' else string($compare),'". Technikai hiba!')} else () )) return $result</Xpath>
+                    <RuleType>VALUECALC_VALIDITY_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+                <Rule ruleId="26">
+                    <Xpath>let $maxTechPageNum := xs:integer(ceiling(max((count(//Block_120001/FieldGroup_120002),count(//Block_120008/FieldGroup_120009),count(//Block_120010/FieldGroup_120003))))), $iterator := if(exists(//Block_120010)) then //Block_120010 else (.) , $result := $iterator ! (let $doc := .,  $chainPos := count(preceding-sibling::Chain_elem) + 1, $chain := ., $value := let $raw := (map:get($matrices, lower-case('NAV_J45_VHKOD'))//inl:Row[if(xs:boolean(false())) then (upper-case(inl:Col[1])=upper-case(($doc !((if(empty($chain/FieldGroup_120003/Field_0A0001G003A/text()) or string($chain/FieldGroup_120003/Field_0A0001G003A/text()) = '') then '' else $chain/FieldGroup_120003/Field_0A0001G003A/text())))) and upper-case(inl:Col[1])=upper-case(($doc !((if(empty($chain/FieldGroup_120003/Field_0A0001G003A/text()) or string($chain/FieldGroup_120003/Field_0A0001G003A/text()) = '') then '' else $chain/FieldGroup_120003/Field_0A0001G003A/text())))) ) else (inl:Col[1]=($doc !((if(empty($chain/FieldGroup_120003/Field_0A0001G003A/text()) or string($chain/FieldGroup_120003/Field_0A0001G003A/text()) = '') then '' else $chain/FieldGroup_120003/Field_0A0001G003A/text()))) and inl:Col[1]=($doc !((if(empty($chain/FieldGroup_120003/Field_0A0001G003A/text()) or string($chain/FieldGroup_120003/Field_0A0001G003A/text()) = '') then '' else $chain/FieldGroup_120003/Field_0A0001G003A/text()))) )]/inl:Col[2], '')[1] return  ( if(count($raw) &gt; 1) then $raw else (if(string($raw) = '0' and not((some $x in (FieldGroup_120003/Field_0A0001G003A/text() ) satisfies not(empty($x))))) then () else $raw))  return  map { 'path': if(FieldGroup_120003/Field_0A0001G004A) then fn:path(FieldGroup_120003/Field_0A0001G004A) else concat(fn:path(//Form_NAV_J44), '/Block_120010/FieldGroup_120003/Field_0A0001G004A'), 'pageIndex': 0, 'value': $value } ) return $result</Xpath>
+                    <RuleType>VALUECALC_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Elem name="Attachment" type="ATTACHMENT">
+            <Rules>
+                <Rule ruleId="ATS_100">
+                    <Xpath>let $invalidFileSize := (sum(//Form_NAV_J44/Attachment_1/fileSize)  &gt; 157286400)  return  (  if ($invalidFileSize) then map{  'errorCode':'13',  'ruleId':'ATS_100',  'fileName': '',  'message': concat('A csatolmányok összesített mérete (', xs:decimal(sum(//Form_NAV_J44/Attachment_1/fileSize)) ,' byte) meghaladja az előírtat!! (157286400 byte)')}  else() )</Xpath>
+                    <RuleType>ATTACHMENT_VALIDITY_RULE</RuleType>
+                    <Severity>ERROR</Severity>
+                </Rule>
+            </Rules>
+        </Elem>
+        <Orders>
+            <AllFieldCalcsOrder>
+                <FieldElem>Field_0A0001G004A</FieldElem>
+                <FieldElem>Field_0A0001G002A</FieldElem>
+                <FieldElem>Field_0BXXXXB004A</FieldElem>
+            </AllFieldCalcsOrder>
+        </Orders>
+        <Matrices>
+            <Matrix matrixId="nav_j45_vhkod">
+                <Row>
+                    <Col>HU311500</Col>
+                    <Col>NAV Bács-Kiskun Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU211000</Col>
+                    <Col>NAV Baranya Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU521000</Col>
+                    <Col>NAV Békés Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU150000</Col>
+                    <Col>NAV Bevetési Igazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU411000</Col>
+                    <Col>NAV Borsod-Abaúj-Zemplén Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU511000</Col>
+                    <Col>NAV Csongrád-Csanád Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU101000</Col>
+                    <Col>NAV Dél-Budapesti Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU170000</Col>
+                    <Col>NAV Észak-budapesti Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU821000</Col>
+                    <Col>NAV Fejér Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU611000</Col>
+                    <Col>NAV Győr-Moson-Sopron Vármegyei Adó-és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU711000</Col>
+                    <Col>NAV Hajdú-Bihar Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU421000</Col>
+                    <Col>NAV Heves Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU321000</Col>
+                    <Col>NAV Jász-Nagykun-Szolnok Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU160000</Col>
+                    <Col>NAV Kelet-budapesti Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU102000</Col>
+                    <Col>NAV Kiemelt Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU621000</Col>
+                    <Col>NAV Komárom-Esztergom Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU130000</Col>
+                    <Col>NAV Központi Irányítása Folyószámla-Felügyeleti Főosztály</Col>
+                </Row>
+                <Row>
+                    <Col>HU831000</Col>
+                    <Col>NAV Nógrád Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU811000</Col>
+                    <Col>NAV Pest Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU121000</Col>
+                    <Col>NAV Repülőtéri Igazgatóság</Col>
+                </Row>
+                <Row>
+                    <Col>HU221000</Col>
+                    <Col>NAV Somogy Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU721000</Col>
+                    <Col>NAV Szabolcs-Szatmár-Bereg Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU190000</Col>
+                    <Col>NAV Szakértői Intézete</Col>
+                </Row>
+                <Row>
+                    <Col>HU231000</Col>
+                    <Col>NAV Tolna Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU911000</Col>
+                    <Col>NAV Vas Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU631000</Col>
+                    <Col>NAV Veszprém Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+                <Row>
+                    <Col>HU921000</Col>
+                    <Col>NAV Zala Vármegyei Adó- és Vámigazgatósága</Col>
+                </Row>
+            </Matrix>
+        </Matrices>
+    </Form>
+</DocumentRules>

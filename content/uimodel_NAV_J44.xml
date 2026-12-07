@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="NAV_J44" info="Jogorvoslati kérelem, kifogás jövedéki ügyekben" mainDocumentId="NAV_J44" major="1" minor="15" mukodesiMod="NORMAL" name="NAV_J44" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Jogorvoslati kérelem, kifogás jövedéki ügyekben" webName="NAV_J44" webOnell="false">
+    <Form id="NAV_J44" name="NAV_J44" webDefaultLength="4" webInfo="Jogorvoslati kérelem, kifogás jövedéki ügyekben" webName="NAV_J44">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="150MB" rsize="2147483647" rsum_size="157286400"/>
+            <ATTACHEMENT id="1" description="Csatolmány" required="0" min_count="0" max_count="0" file_extensions="*"/>
+        </Attachements>
+        <DynamicStructure id="120007" maxCount="999">
+            <PartIndex fgId="120007" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="false" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120002.html" fgroupType="NORMAL" id="120002" name="Azonosító adatok " wId="FG1">
+            <Fid>0A0001F001A</Fid>
+            <Fid>0A0001F002A</Fid>
+            <Fid>0A0001F004A</Fid>
+            <Fid>120011</Fid>
+            <Fid>0A0001F005A</Fid>
+            <Fid>0A0001F006A</Fid>
+            <Fid>0A0001F007A</Fid>
+            <Layout type="HORIZONTAL" wId="FG1_H1">
+                <Field id="0A0001F001A" label="Adószám" labelGrid="2" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.ADOIG" webLength="3" wId="FG1_H1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG1_H2">
+                <Field id="0A0001F002A" label="Adóazonosító jel" labelGrid="2" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.ADOAZON" webLength="3" wId="FG1_H2_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG1_H3">
+                <Field id="0A0001F004A" label="Név" labelGrid="1" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.NEV" webLength="11" wId="FG1_H3_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+            <Layout type="GROUP" wId="FG1_G4">
+                <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG1_G4_V1">
+                    <Field id="120011" label="Cím:" mandatory="false" readonly="false" searcher="false" style="text--size-14" type="LABEL" webLength="4" wId="FG1_G4_V1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                </Layout>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG1_H5">
+                <Field id="0A0001F005A" label="Irányítószám " labelGrid="2" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.IRSZAM" webLength="1" wId="FG1_H5_F1" calculated="false" default="false" irids="5" mask="########" maxLength="8" metaType="1"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG1_H6">
+                <Field id="0A0001F006A" label="város/község" labelGrid="2" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.VAROS" webLength="10" wId="FG1_H6_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG1_H7">
+                <Field id="0A0001F007A" label="cím / helyrajzi szám" labelGrid="4" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.CIM" webLength="8" wId="FG1_H7_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120003.html" fgroupType="NORMAL" id="120003" name="Kérelem, kifogás típusa " wId="FG2">
+            <Fid>0A0001G001A</Fid>
+            <Fid>0A0001G002A</Fid>
+            <Fid>0A0001G003A</Fid>
+            <Fid>0A0001G004A</Fid>
+            <Fid>0A0001G005A</Fid>
+            <Fid>0A0001G006A</Fid>
+            <Fid>0A0001G007A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG2_G1_I1_IGH1">
+                        <Field id="0A0001G001A" label="Kérelem típusa/kifogás típusa" labelGrid="3" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="iktato.biztip" webLength="2" wId="FG2_G1_I1_IGH1_F1" calculated="false" default="false" dynList="false" help="D_38173.html" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="7" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001G002A" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="___38174" webLength="7" wId="FG2_G1_I1_IG2_F1" calculated="true" default="false" irids="8" maxLength="256" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG2_G1_I1_IGH3">
+                        <Field id="0A0001G003A" label="Jogorvoslattal/ kifogással érintett döntést meghozó NAV igazgatóság" labelGrid="7" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="fej.cimzett_vhkod" webLength="2" wId="FG2_G1_I1_IGH3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="11" metaType="1" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG2_G1_I1_IG4">
+                        <Field id="0A0001G004A" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="___38206" webLength="8" wId="FG2_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="300" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG2_G1_I1_IGH5">
+                        <Field id="0A0001G005A" label="Jogorvoslattal/ kifogással érintett  döntés iktatószáma" labelGrid="6" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.HIVAZON" webLength="2" wId="FG2_G1_I1_IGH5_F1" calculated="false" default="false" help="D_5140.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="true" grid="4" type="INLINE_GROUP_HORIZONTAL">
+                        <Field id="120012" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="4" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP_HORIZONTAL" wId="FG2_G1_I1_IGH7">
+                        <Field id="0A0001G006A" label="Hiánypótlás" labelGrid="1" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="sHIANYPOTLAS" webLength="1" wId="FG2_G1_I1_IGH7_F1" calculated="false" default="false" help="D_36720.html" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG2_G1_I1_IGH8">
+                        <Field id="0A0001G007A" label="Hiánypótlásra felszólítás iktatószáma" labelGrid="4" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.KAPCSIKTSZ" webLength="2" wId="FG2_G1_I1_IGH8_F1" calculated="false" default="false" help="D_38198.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120009.html" fgroupType="NORMAL" id="120009" name="Aláírás " wId="FG3">
+            <Fid>0A0001H001A</Fid>
+            <Fid>0A0001H002A</Fid>
+            <Fid>0A0001H003A</Fid>
+            <Fid>0A0001H00500A</Fid>
+            <Fid>0A0001H00501A</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH1">
+                        <Field id="0A0001H001A" label="Helység" labelGrid="1" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="kelthely" webLength="4" wId="FG3_G1_I1_IGH1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_I1_IG2">
+                        <Field id="0A0001H002A" label="Dátum" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="IKTATO.BKELT" webLength="2" wId="FG3_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH3">
+                        <Field id="0A0001H003A" label="Bejelentő azonosító" labelGrid="2" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="XML_ABEV.BEJELENT_ADOAZON" webLength="3" wId="FG3_G1_I1_IGH3_F1" calculated="false" default="false" help="D_5157.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH4">
+                        <Field id="0A0001H00500A" label="Bejelentett, a nyomtatvány aláírására jogosult állandó meghatalmazás jelölése:" labelGrid="7" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="all_meghat" webLength="1" wId="FG3_G1_I1_IGH4_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH5">
+                        <Field id="0A0001H00501A" label="Eseti meghatalmazás csatolásának jelölése:" labelGrid="4" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="eseti_meghat" webLength="1" wId="FG3_G1_I1_IGH5_F1" calculated="false" default="false" irids="9" metaType="4"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120015" chainView="HORIZONTAL" defaultGroup="false" index="3" maxCount="999" nextId="120016" toggleSwitch="false" type="DYNAMIC" visualType="open" webHelp="G_120007.html" fgroupType="NORMAL" id="120007" name="Beadvány szövege " wId="FG4">
+            <Fid>0BXXXXC001A</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG4_V1">
+                <Field id="0BXXXXC001A" label="Beadvány szövege" labelPosition="TOP" mandatory="false" readonly="false" rows="10" searcher="false" type="TEXTAREA" vid="v_nat_jog_ker.kerelem" webLength="4" calculated="false" default="false" irids="8" maxLength="999" metaType="1"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120015" chainView="HORIZONTAL" defaultGroup="false" index="0" maxCount="999" nextId="120007" position="TOP" toggleSwitch="false" type="DYNAMIC" fgroupType="EGYEDI_LANC_ELEM" id="120016" name="Egyedi lánc eleme elől" parentId="120007" wId="FG5">
+            <Fid>0BXXXXB004A</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout grid="1" longLabel="false" type="VERTICAL" wId="FG5_V1">
+                <Field id="0BXXXXB004A" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="01_lapszam" webLength="1" wId="FG5_V1_F1" calculated="true" default="false" irids="3" mask="###" maxLength="3" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <GuiLabel grid="4" id="120011" style="text--size-14" label="Cím:"/>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="M_120001.html" id="120001" leaf="true" name="Azonosító adatok " parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120010.html" id="120010" leaf="true" name="Kérelem, kifogás típusa " parentId="ROOT_MENUITEM" pos="2" wizard="false">
+                    <FieldGroupId>120003</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120008.html" id="120008" leaf="true" name="Aláírás " parentId="ROOT_MENUITEM" pos="3" wizard="false">
+                    <FieldGroupId>120009</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120005.html" id="120005" leaf="true" name="Beadvány szövege " parentId="ROOT_MENUITEM" pos="4" wizard="false">
+                    <FieldGroupId>120007</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120010"/>
+                <TileMenuItem id="120008"/>
+                <TileMenuItem id="120005"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>30</CalcId>
+            <Msg>Csak azonosítás nélküli belépéskor tölthető! (Hibakód=&lt;30&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>15</CalcId>
+            <Msg>[Azonosító adatok/Azonosító adatok] Kötelező kitölteni az adózó adószámát vagy adóazonosító jelét!  (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="fatalerror">
+            <CalcId>29</CalcId>
+            <Msg>[Beadvány szövege/Beadvány szövege] Kötelező a beadvány szövegének kitöltése vagy  melléklet csatolása!  (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>16</CalcId>
+            <Msg>[Nyomtatvány] [Főlap] A bejelentő azonosítót elektronikus beküldés esetén kötelező tölteni. (Hibakód=&lt;16/&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="6" msgLevel="fatalerror">
+            <CalcId>4</CalcId>
+            <Msg>[Azonosító adatok/Azonosító adatok] Az adószám CDV hibás!  (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="fatalerror">
+            <CalcId>5</CalcId>
+            <Msg>[Azonosító adatok/Azonosító adatok] Az adózó adószáma és az adózó adóazonosító jele egyszerre nem lehet kitöltve!  (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="fatalerror">
+            <CalcId>2</CalcId>
+            <Msg>[Azonosító adatok/Azonosító adatok] Az adóazonosító jel CDV hibás!  (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="fatalerror">
+            <CalcId>3</CalcId>
+            <Msg>[Azonosító adatok/Azonosító adatok] Az adózó adószáma és az adózó adóazonosító jele egyszerre nem lehet kitöltve!  (Hibakód=&lt;M002&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="fatalerror">
+            <CalcId>27</CalcId>
+            <Msg>[Kérelem, kifogás típusa/Kérelem, kifogás típusa] Kötelező kitölteni a jogorvoslattal, kifogással érintett döntés iktatószámát!  (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="fatalerror">
+            <CalcId>28</CalcId>
+            <Msg>[Kérelem, kifogás típusa/Kérelem, kifogás típusa] Hibás a jogorvoslattal/kifogással érintett döntés iktatószáma!  (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="fatalerror">
+            <CalcId>23</CalcId>
+            <Msg>[Kérelem, kifogás típusa/Kérelem, kifogás típusa] Hivatkozott ügyszám megadásakor a hiánypótlás jelölése kötelező!  (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="fatalerror">
+            <CalcId>24</CalcId>
+            <Msg>[Kérelem, kifogás típusa/Kérelem, kifogás típusa] Hiánypótlás jelölésekor a hivatkozott ügyszám megadása kötelező!  (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="fatalerror">
+            <CalcId>11</CalcId>
+            <Msg>[Azonosító adatok/Azonosító adatok] Hibás a dátum!  (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="fatalerror">
+            <CalcId>14</CalcId>
+            <Msg>[Főlap] CDV hibás adóazonosító jel! (Hibakód=&lt;14/&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>100008</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+        <SearchFieldGroupId>120009</SearchFieldGroupId>
+        <SearchFieldGroupId>120007</SearchFieldGroupId>
+        <SearchFieldGroupId>120016</SearchFieldGroupId>
+        <ValuesList id="-908741262" index="1">
+            <List>1=Fellebbezés (Air. 124. §)</List>
+            <List>2=Felügyeleti intézkedés iránti kérelem (Air. 128. §)</List>
+            <List>3=Kifogás lefoglalás elrendelése ellen (Jöt. 102. § (2) bekezdés)</List>
+            <List>4=Kifogás csomagküldemény visszatartása ellen (Jöt. 98. § (3) bekezdés</List>
+            <Value>1</Value>
+            <Value>2</Value>
+            <Value>3</Value>
+            <Value>4</Value>
+        </ValuesList>
+        <ValuesList id="-2126262182" index="2">
+            <List>HU311500=NAV Bács-Kiskun Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU211000=NAV Baranya Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU521000=NAV Békés Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU150000=NAV Bevetési Igazgatósága</List>
+            <List>HU411000=NAV Borsod-Abaúj-Zemplén Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU511000=NAV Csongrád-Csanád Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU101000=NAV Dél-Budapesti Adó- és Vámigazgatósága</List>
+            <List>HU170000=NAV Észak-budapesti Adó- és Vámigazgatósága</List>
+            <List>HU821000=NAV Fejér Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU611000=NAV Győr-Moson-Sopron Vármegyei Adó-és Vámigazgatósága</List>
+            <List>HU711000=NAV Hajdú-Bihar Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU421000=NAV Heves Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU321000=NAV Jász-Nagykun-Szolnok Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU160000=NAV Kelet-budapesti Adó- és Vámigazgatósága</List>
+            <List>HU102000=NAV Kiemelt Adó- és Vámigazgatósága</List>
+            <List>HU621000=NAV Komárom-Esztergom Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU831000=NAV Nógrád Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU811000=NAV Pest Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU121000=NAV Repülőtéri Igazgatóság</List>
+            <List>HU221000=NAV Somogy Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU721000=NAV Szabolcs-Szatmár-Bereg Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU190000=NAV Szakértői Intézete</List>
+            <List>HU231000=NAV Tolna Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU911000=NAV Vas Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU631000=NAV Veszprém Vármegyei Adó- és Vámigazgatósága</List>
+            <List>HU921000=NAV Zala Vármegyei Adó- és Vámigazgatósága</List>
+            <Value>HU311500</Value>
+            <Value>HU211000</Value>
+            <Value>HU521000</Value>
+            <Value>HU150000</Value>
+            <Value>HU411000</Value>
+            <Value>HU511000</Value>
+            <Value>HU101000</Value>
+            <Value>HU170000</Value>
+            <Value>HU821000</Value>
+            <Value>HU611000</Value>
+            <Value>HU711000</Value>
+            <Value>HU421000</Value>
+            <Value>HU321000</Value>
+            <Value>HU160000</Value>
+            <Value>HU102000</Value>
+            <Value>HU621000</Value>
+            <Value>HU831000</Value>
+            <Value>HU811000</Value>
+            <Value>HU121000</Value>
+            <Value>HU221000</Value>
+            <Value>HU721000</Value>
+            <Value>HU190000</Value>
+            <Value>HU231000</Value>
+            <Value>HU911000</Value>
+            <Value>HU631000</Value>
+            <Value>HU921000</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
